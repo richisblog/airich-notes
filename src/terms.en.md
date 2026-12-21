@@ -62,7 +62,7 @@ You agree not to use the App to:
 
 ## 11. Intellectual property and open source
 The App's name, marks, interface design, code (other than third-party components) and documentation belong to the Developer or the relevant rights holders.
-The App is built on an MIT-licensed open-source project and uses third-party components released under the MIT License, the Apache License 2.0, the SIL Open Font License and others, listed in Settings › About › Acknowledgements. Each component is governed by its own licence, which prevails for that component where it conflicts with these Terms.
+The App is built on an MIT-licensed open-source project and uses third-party components released under the MIT License, the Apache License 2.0, the BSD 3-Clause License, the SIL Open Font License and others, including PDFium by Google and the Chromium authors, used to edit pictures in PDFs. They are listed, with their licences in full, in Settings › About › Acknowledgements. Each component is governed by its own licence, which prevails for that component where it conflicts with these Terms.
 
 ## 12. Updates and availability
 The Developer may, but need not, provide updates, fixes or new features, and may change, suspend or discontinue the App or any feature without liability to you.
