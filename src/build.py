@@ -99,13 +99,13 @@ def document(lang, name):
 HOME = {
     'zh': dict(title='Airich Notes · iPad 手写笔记', kicker='iPad 手写笔记', h1='手写、录音与资料，<br>集中在一处。',
                sub='录音与笔迹同步回放，转写在本机完成。没有账号，没有服务器，你的内容只保存在你的设备上。',
-               a1='用户协议', a2='隐私政策',
+               a1='用户协议', a2='隐私政策', beta='公测中', join='加入 TestFlight 公测', note='在 iPad 上安装 TestFlight 后打开链接即可加入。',
                facts=[('不收集数据', '无账号、无统计、无广告'), ('本机转写', '录音不离开设备'), ('iCloud 同步', '存于你自己的账户'), ('AI 由你选择', '直接连接你选的服务商')],
                cards=[('terms', '法律文件', '用户协议', '使用本应用的规则、你的权利，以及开发者与第三方服务之间的责任界限。', '阅读全文'),
                       ('privacy', '隐私', '隐私政策', '我们不收集、不存储、不出售你的任何信息。这里说明数据保存在哪里、由谁处理。', '阅读全文')]),
     'en': dict(title='Airich Notes · Handwritten notes for iPad', kicker='Handwritten notes for iPad', h1='Handwriting, recordings<br>and documents, together.',
                sub='Recordings replay in step with your ink and are transcribed on the device. No account, no server: your content stays on your devices.',
-               a1='Terms of Use', a2='Privacy Policy',
+               a1='Terms of Use', a2='Privacy Policy', beta='Public beta', join='Join the TestFlight beta', note='Install TestFlight on your iPad, then open the link to join.',
                facts=[('Collects no data', 'No account, analytics or ads'), ('On-device transcription', 'Recordings stay on the device'), ('iCloud sync', 'Kept in your own account'), ('Your choice of AI', 'Straight to the provider you pick')],
                cards=[('terms', 'Legal', 'Terms of Use', 'The rules for using the app, your rights, and where the developer\'s responsibility ends and third-party services begin.', 'Read in full'),
                       ('privacy', 'Privacy', 'Privacy Policy', 'We collect, store and sell nothing. Here is where your data lives and who handles it.', 'Read in full')]),
@@ -118,8 +118,9 @@ def home(lang):
     cards = ''.join(f'''<a class="card fade" href="{k}.html"><span class="eyebrow">{e}</span><h3>{h}</h3><p>{p}</p><span class="go">{go} →</span></a>'''
                     for k, e, h, p, go in d['cards'])
     page = head(lang, d['title']) + nav(lang, 'home') + f'''<main class="wrap">
-<section class="intro"><div><div class="eyebrow">{d["kicker"]}</div><h1>{d["h1"]}</h1><p>{d["sub"]}</p>
-<div class="actions"><a class="btn primary" href="terms.html">{d["a1"]}</a><a class="btn" href="privacy.html">{d["a2"]}</a></div></div>
+<section class="intro"><div><div class="eyebrow"><span class="beta">{d["beta"]}</span>{d["kicker"]}</div><h1>{d["h1"]}</h1><p>{d["sub"]}</p>
+<div class="actions"><a class="btn primary" href="https://testflight.apple.com/join/neSY9XPS">{d["join"]}</a><a class="btn" href="terms.html">{d["a1"]}</a><a class="btn" href="privacy.html">{d["a2"]}</a></div>
+<p class="note">{d["note"]}</p></div>
 <div class="shot"><img src="../assets/icon.png" alt="Airich Notes"></div></section>
 <section class="facts">{facts}</section>
 <section class="cards">{cards}</section>

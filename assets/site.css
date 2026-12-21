@@ -96,3 +96,6 @@ footer .end{margin-left:auto}
 .fade{opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease}
 .fade.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.beta{display:inline-block;margin-right:10px;padding:2px 8px;border-radius:999px;background:var(--accent);color:#fff;letter-spacing:.04em}
+@media (prefers-color-scheme:dark){.beta{color:#111}}
+.intro .note{margin-top:14px;font-size:13px;color:var(--ink-3)}
