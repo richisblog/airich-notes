@@ -1,41 +1,132 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Airich Notes Privacy Policy</title><style>body{font:17px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;background:#f3efe6;color:#1d1d1f;margin:0}
-main{max-width:720px;margin:0 auto;padding:48px 24px 80px}h1{font-size:30px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}
-p{margin:8px 0}.meta{color:#6e6e73;font-size:15px}nav{font-size:15px;margin-bottom:32px}nav a{color:#2c4fd1;margin-right:16px;text-decoration:none}
-ul{padding-left:20px}li{margin:4px 0}@media(prefers-color-scheme:dark){body{background:#1c1c1e;color:#f2f2f7}.meta{color:#a1a1a6}nav a{color:#7b9bff}}</style></head><body><main>
-<nav><a href="./">Home</a><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="../zh/terms.html">中文</a></nav>
-<h1>Airich Notes Privacy Policy</h1>
-<p class="meta">Effective: December 20, 2026</p>
-<p>This policy explains how Airich Notes (“the app”) handles your information. In short: the app does not collect personal information, and your content stays on your own devices and in your own iCloud.</p>
-<h2>1. What we don&#x27;t collect</h2>
-<p>The app has no accounts, runs no servers that receive your content, and contains no advertising, analytics or crash-reporting tools. It does not track you across other apps or websites. The developer cannot access your notes, recordings, transcripts or keys.</p>
-<h2>2. What is stored on your device</h2>
-<p>Notes, PDFs, pictures, recordings and transcripts are stored on your device. If you turn on iCloud sync, they are also stored in the private space of your own iCloud account and handled by Apple under its privacy policy. API keys are stored in the device keychain. Sign-ins in the built-in browser (cookies) are stored on your device.</p>
-<h2>3. Permissions</h2>
-<p>The app asks for a permission only when you use the feature that needs it, and you can turn it off at any time in the system Settings:</p>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Terms of Use · Airich Notes</title>
+<link rel="icon" href="../assets/favicon.png"><link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="preload" href="../assets/Fraunces.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="ruled" aria-hidden="true"></div><canvas id="ink" aria-hidden="true"></canvas><div class="grain" aria-hidden="true"></div><div class="torch" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav glass" aria-label="Site">
+<a class="brand" href="./"><img src="../assets/icon.png" alt=""><span>Airich Notes</span></a>
+<div class="links"><a href="./">Home</a><a href="terms.html" class="on">Terms</a><a href="privacy.html">Privacy</a></div>
+<a class="lang" href="../zh/terms.html" hreflang="zh-Hans">中文</a>
+</nav>
+<div class="doc"><main>
+<header class="hero"><span class="kicker glass"><b></b>Legal</span>
+<h1 class="title" data-split>Terms of Use</h1><svg class="swash" viewBox="0 0 520 34" aria-hidden="true"><defs><linearGradient id="swashGrad" x1="0" x2="1">
+<stop offset="0" stop-color="#3E6B4E"/><stop offset=".45" stop-color="#2747B8"/><stop offset=".8" stop-color="#E0715B"/><stop offset="1" stop-color="#F5C842"/></linearGradient></defs>
+<path d="M4 22 C 80 6, 150 30, 230 16 S 380 4, 440 18 S 500 26, 516 12"/></svg><p class="meta">Effective December 20, 2026　·　Version 3.0</p></header>
+<p class="lede glass">Please read these Terms carefully, in particular the provisions shown in bold, which exclude or limit our liability and govern how disputes are resolved. By downloading, installing, opening or otherwise using Airich Notes, you confirm that you have read, understood and agree to be bound by these Terms. If you do not agree, stop using the app and delete it.</p>
+<article>
+<section id="s1"><h2><span class="n" aria-hidden="true">1</span>Who these Terms are between</h2>
+<p>These Terms are an agreement between you and the developer of Airich Notes ("the Developer", "we", "us") governing your use of the Airich Notes app for iPad ("the App").</p>
+<p>These Terms, the Privacy Policy and the AI Use and Privacy Notice together form the whole agreement. Where one of those documents addresses a matter specifically, it prevails on that matter.</p>
+<p>If you obtained the App from the Apple App Store, you must also comply with the Apple Media Services Terms and Conditions and their Usage Rules. Where these Terms conflict with Apple's rules, Apple's rules prevail to the extent of the conflict.</p></section>
+<section id="s2"><h2><span class="n" aria-hidden="true">2</span>Definitions</h2>
 <ul>
-<li>Microphone: recording and voice input;</li>
-<li>Speech Recognition: transcribing recordings on this device;</li>
-<li>Camera: taking photos or scanning documents into notes;</li>
-<li>Photos: adding pictures to notes, or saving pictures to your library;</li>
-<li>Calendars: reading today&#x27;s events to write them on a page when you ask;</li>
-<li>Face ID / Touch ID: opening locked notebooks.</li>
-</ul>
-<h2>4. On-device processing</h2>
-<p>Handwriting recognition, text recognition and transcription run on your device and are not uploaded. With the Qwen3-ASR model downloaded, transcription also runs on your device.</p>
-<h2>5. When the app goes online</h2>
+<li><strong>"App"</strong> means Airich Notes and its updates, upgrades, patches, bundled resources and documentation.</li>
+<li><strong>"Your Content"</strong> means anything you create, import, record, edit or save in the App, including notes, handwriting, documents, PDFs, images, recordings, transcripts and study cards.</li>
+<li><strong>"Third-Party Services"</strong> means services not provided or controlled by the Developer, including Apple iCloud, the App Store, the AI websites or API providers you choose, Hugging Face, and the websites you visit in the built-in browser.</li>
+<li><strong>"Your Device"</strong> means the device on which you install the App.</li>
+</ul></section>
+<section id="s3"><h2><span class="n" aria-hidden="true">3</span>Eligibility and minors</h2>
+<p>You must have the legal capacity required by the law where you live.</p>
+<p><strong>Users in mainland China under 14, users in the United States under 13, and users below the age of digital consent where they live may use the App only with the consent and supervision of a parent or guardian.</strong> The parent or guardian should read these Terms and the Privacy Policy and is responsible for the minor's use.</p>
+<p>The App is not directed at children and does not knowingly collect personal information from anyone. See the Privacy Policy.</p></section>
+<section id="s4"><h2><span class="n" aria-hidden="true">4</span>Licence</h2>
+<p>Subject to these Terms, the Developer grants you a personal, non-exclusive, non-transferable, non-sublicensable, revocable and limited licence to install and use the App on Apple devices that you own or control, as permitted by Apple's Usage Rules.</p>
+<p>The App is licensed, not sold. All rights not expressly granted are reserved by the Developer or the relevant rights holders.</p></section>
+<section id="s5"><h2><span class="n" aria-hidden="true">5</span>What the App is: a tool on your device, not a platform</h2>
+<p>The App is a note-taking tool that runs on Your Device. <strong>The Developer provides no accounts and operates no servers that receive, store or process Your Content, and does not access, view, collect, sell or share Your Content or your personal information in any way.</strong></p>
+<p>Your Content stays on Your Device or, if you turn it on, in your own iCloud account. Storage, sync, backup and transmission are carried out by the device, operating system and Third-Party Services you choose. The Developer is not a processor of that data and cannot access it.</p>
+<p>For the same reason, the Developer cannot retrieve, restore, export or delete content on Your Device or in iCloud for you. Keep your own copies using Settings › Backup, iCloud or other means.</p></section>
+<section id="s6"><h2><span class="n" aria-hidden="true">6</span>Your Content</h2>
+<p>You keep all rights in Your Content. These Terms give the Developer no rights in it.</p>
+<p>You must make sure you have the right to import, record or process any content you use, and you are solely responsible for its lawfulness and accuracy and for its consequences.</p>
+<p><strong>To the fullest extent permitted by law, the Developer is not liable for any loss, corruption or disclosure of Your Content caused by loss of or damage to a device, system updates, iCloud sync problems, accidental deletion or any other cause.</strong></p></section>
+<section id="s7"><h2><span class="n" aria-hidden="true">7</span>Third-Party Services</h2>
+<p>The App may let you connect to or use Third-Party Services, including:</p>
 <ul>
-<li>AI features: only when you use them, what the request needs is sent to the provider you chose, as described in the AI Notice;</li>
-<li>Built-in browser: the sites you open, under their own privacy policies;</li>
-<li>Model download: downloading the transcription model in Settings › Recordings fetches files from Hugging Face, which can see your IP address and other network information;</li>
-<li>App information: details of reference apps shown from the App Store are looked up with Apple.</li>
+<li>iCloud sync, provided by Apple under Apple's terms and privacy policy;</li>
+<li>AI websites you choose and sign in to, or AI providers whose API key you enter;</li>
+<li>the optional Qwen3-ASR speech recognition model, downloaded from Hugging Face under the Apache License 2.0;</li>
+<li>any website you visit in the built-in browser.</li>
 </ul>
-<p>Apart from AI features, none of these requests contain your notes.</p>
-<h2>6. Children</h2>
-<p>The app does not collect information from children under 14. Minors should have a parent or guardian&#x27;s consent before using AI features.</p>
-<h2>7. Your control</h2>
-<p>You can delete notes, recordings, the downloaded model and API keys at any time, or turn off AI in Settings › AI. Deleting the app removes all its data from the device; data in iCloud can be managed in Settings › Apple Account › iCloud. To delete content already sent to an AI provider, follow that provider&#x27;s procedure.</p>
-<h2>8. Changes</h2>
-<p>When this policy changes, the new version and its effective date are published in the app.</p>
-</main></body></html>
+<p><strong>Third-Party Services are provided independently by their own providers, who are responsible for them. Your relationship with them is direct; the Developer is not a party to it, does not control, review or guarantee their content, availability, security, legal compliance or handling of your data, and is not liable for any loss they cause.</strong> You are responsible for reading and accepting their terms and privacy policies and for any fees they charge you.</p></section>
+<section id="s8"><h2><span class="n" aria-hidden="true">8</span>AI features and generated content</h2>
+<p>AI features in the App are provided entirely by the third-party provider you choose. Only when you start an action is the content you select sent from Your Device directly to that provider, never through any server of the Developer.</p>
+<p><strong>AI-generated content may be inaccurate, incomplete, outdated or biased. It is for reference only and is not medical, legal, financial, tax, academic or any other professional advice.</strong> Verify important information yourself; you are responsible for decisions you make based on generated content and for their consequences.</p>
+<p>You must not use AI features to create or spread content that breaks the law, infringes the rights of others or offends public order and morals. Users in mainland China must also comply with the Interim Measures for the Management of Generative Artificial Intelligence Services and the rules of their chosen provider.</p>
+<p>The Developer is not responsible for AI providers' output, model behaviour, outages, fees or data handling.</p></section>
+<section id="s9"><h2><span class="n" aria-hidden="true">9</span>Recording and transcription</h2>
+<p>The microphone is used only when you start a recording. Transcription runs on Your Device by default, and the optional enhanced model also runs on Your Device.</p>
+<p><strong>Before recording anyone, you are responsible for complying with the laws and rules where you are.</strong> Some places, including several US states such as California, Illinois and Washington, require the consent of everyone in a conversation before it is recorded. Chinese law protects privacy and personal information, and schools, meetings and venues may prohibit recording. You alone are responsible for any dispute, claim or liability arising from your recordings.</p></section>
+<section id="s10"><h2><span class="n" aria-hidden="true">10</span>Acceptable use</h2>
+<p>You agree not to use the App to:</p>
+<ul>
+<li>break the laws of the People's Republic of China, the United States or any other place that applies to you;</li>
+<li>infringe anyone's copyright, trademark, privacy, likeness, personal information or other rights;</li>
+<li>create, copy or spread unlawful or harmful material;</li>
+<li>reverse engineer, decompile or disassemble the App, except as applicable law or an open-source licence expressly permits;</li>
+<li>circumvent or break the security or technical protections of the App or of Third-Party Services;</li>
+<li>rent, lend, sell, sublicense or distribute the App in breach of these Terms or Apple's Usage Rules.</li>
+</ul></section>
+<section id="s11"><h2><span class="n" aria-hidden="true">11</span>Intellectual property and open source</h2>
+<p>The App's name, marks, interface design, code (other than third-party components) and documentation belong to the Developer or the relevant rights holders.</p>
+<p>The App is built on an MIT-licensed open-source project and uses third-party components released under the MIT License, the Apache License 2.0, the SIL Open Font License and others, listed in Settings › About › Acknowledgements. Each component is governed by its own licence, which prevails for that component where it conflicts with these Terms.</p></section>
+<section id="s12"><h2><span class="n" aria-hidden="true">12</span>Updates and availability</h2>
+<p>The Developer may, but need not, provide updates, fixes or new features, and may change, suspend or discontinue the App or any feature without liability to you.</p>
+<p>Some features depend on device model, system version, storage, network or Third-Party Services and may not be available on every device or in every region.</p></section>
+<section id="s13"><h2><span class="n" aria-hidden="true">13</span>Disclaimer of warranties</h2>
+<p><strong>To the fullest extent permitted by applicable law, the App is provided "as is" and "as available", without warranties of any kind, express, implied or statutory, including warranties of merchantability, fitness for a particular purpose, title, non-infringement, accuracy, uninterrupted availability, freedom from errors or viruses, or freedom from data loss.</strong></p>
+<p>You use the App at your own risk.</p></section>
+<section id="s14"><h2><span class="n" aria-hidden="true">14</span>Limitation of liability</h2>
+<p><strong>To the fullest extent permitted by applicable law, the Developer is not liable for any indirect, incidental, special, punitive or consequential damages, including loss of profits, data, goodwill or business, or the cost of substitute services, whether based on contract, tort (including negligence), strict liability or any other theory, even if advised of the possibility of such damages.</strong></p>
+<p><strong>To the extent permitted by applicable law, the Developer's total liability arising out of these Terms or the App is limited to the amount you actually paid for the App in the twelve months before the claim, or, if you paid nothing, US$15 or RMB 100, whichever applies where you live.</strong></p>
+<p>Some jurisdictions do not allow certain warranties or liabilities to be excluded or limited; in those places these provisions apply only as far as the law allows. Nothing in these Terms excludes or limits liability that cannot lawfully be excluded or limited, including liability for personal injury caused by intent or gross negligence, or affects consumer rights that cannot be waived by contract.</p></section>
+<section id="s15"><h2><span class="n" aria-hidden="true">15</span>Indemnity</h2>
+<p>To the extent permitted by law, you agree to indemnify and hold the Developer harmless from any third-party claim, penalty or loss, including reasonable legal fees, arising from your breach of these Terms or of the law, your infringement of anyone's rights, Your Content, your recordings or your use of Third-Party Services.</p></section>
+<section id="s16"><h2><span class="n" aria-hidden="true">16</span>Apple</h2>
+<p>If you obtained the App from the Apple App Store, you and the Developer acknowledge that:</p>
+<ul>
+<li>these Terms are between you and the Developer only, not Apple, and Apple is not responsible for the App or its content;</li>
+<li>Apple has no obligation to provide any maintenance or support for the App;</li>
+<li>if the App fails to conform to any applicable warranty, you may notify Apple and Apple will refund the purchase price (if any); to the maximum extent permitted by law, Apple has no other warranty obligation regarding the App;</li>
+<li>the Developer, not Apple, is responsible for addressing any product liability claims, claims that the App fails to meet legal or regulatory requirements, and claims under consumer protection, privacy or similar laws;</li>
+<li>the Developer, not Apple, is responsible for investigating, defending, settling and discharging any third-party claim that the App infringes that party's intellectual property rights;</li>
+<li>you represent that you are not located in a country subject to a US Government embargo or designated as "terrorist supporting", and that you are not on any US Government list of prohibited or restricted parties;</li>
+<li>Apple and its subsidiaries are third-party beneficiaries of these Terms and, once you accept them, Apple may enforce these Terms against you as a third-party beneficiary.</li>
+</ul></section>
+<section id="s17"><h2><span class="n" aria-hidden="true">17</span>Export control</h2>
+<p>You must comply with applicable export control and sanctions laws, including the US Export Administration Regulations and the Export Control Law of the People's Republic of China, and must not use, export or re-export the App in breach of them.</p></section>
+<section id="s18"><h2><span class="n" aria-hidden="true">18</span>Termination</h2>
+<p>You may end these Terms at any time by stopping use of the App and deleting it. Your licence ends automatically if you breach these Terms.</p>
+<p>After termination you must stop using the App. Provisions that by their nature should survive termination, including sections 6, 7, 8, 9, 11, 13, 14, 15, 16 and 19, survive. Export or back up Your Content before deleting the App.</p></section>
+<section id="s19"><h2><span class="n" aria-hidden="true">19</span>Governing law and disputes</h2>
+<p><strong>If you live in mainland China:</strong> these Terms are governed by the laws of the People's Republic of China (for this purpose excluding the laws of Hong Kong, Macao and Taiwan). The parties will try to resolve disputes amicably; failing that, either party may bring proceedings in a competent people's court where the defendant is domiciled.</p>
+<p><strong>If you live in the United States:</strong> these Terms are governed by US federal law and the law of the state where you live, without regard to conflict-of-laws rules. To the extent permitted by law, any dispute must be brought individually and not as a plaintiff or class member in any class, collective or representative action.</p>
+<p><strong>If you live elsewhere:</strong> the mandatory consumer protections of the law where you habitually live apply; other matters are governed by the laws of the People's Republic of China.</p>
+<p>The United Nations Convention on Contracts for the International Sale of Goods does not apply.</p></section>
+<section id="s20"><h2><span class="n" aria-hidden="true">20</span>Changes to these Terms</h2>
+<p>We may revise these Terms from time to time. The revised Terms will be posted on this page with a new effective date, and material changes will be shown prominently in the App. If you keep using the App after a revision takes effect, you accept the revised Terms; if you do not agree, stop using the App.</p></section>
+<section id="s21"><h2><span class="n" aria-hidden="true">21</span>General</h2>
+<ul>
+<li><strong>Entire agreement:</strong> these Terms and the documents they refer to are the entire agreement between you and the Developer about the App.</li>
+<li><strong>Severability:</strong> if any provision is held invalid or unenforceable, the rest remain in effect and that provision is enforced to the fullest extent permitted.</li>
+<li><strong>No waiver:</strong> a failure or delay in exercising a right is not a waiver of it.</li>
+<li><strong>Assignment:</strong> you may not assign your rights or obligations without the Developer's written consent. The Developer may assign these Terms as permitted by law.</li>
+<li><strong>Language:</strong> these Terms are published in Chinese and English. If the versions differ, the Chinese version prevails for users in mainland China and the English version for everyone else.</li>
+</ul></section>
+<section id="s22"><h2><span class="n" aria-hidden="true">22</span>Contact</h2>
+<p>For questions, comments or complaints about these Terms, open an issue in the GitHub repository that hosts this site: <a href="https://github.com/richisblog/airich-notes/issues">github.com/richisblog/airich-notes/issues</a>. We will reply within a reasonable time.</p></section>
+</article></main>
+<aside class="toc glass" aria-label="Contents"><h4>Contents</h4><a href="#s1">1. Who these Terms are between</a><a href="#s2">2. Definitions</a><a href="#s3">3. Eligibility and minors</a><a href="#s4">4. Licence</a><a href="#s5">5. What the App is: a tool on your device, not a platform</a><a href="#s6">6. Your Content</a><a href="#s7">7. Third-Party Services</a><a href="#s8">8. AI features and generated content</a><a href="#s9">9. Recording and transcription</a><a href="#s10">10. Acceptable use</a><a href="#s11">11. Intellectual property and open source</a><a href="#s12">12. Updates and availability</a><a href="#s13">13. Disclaimer of warranties</a><a href="#s14">14. Limitation of liability</a><a href="#s15">15. Indemnity</a><a href="#s16">16. Apple</a><a href="#s17">17. Export control</a><a href="#s18">18. Termination</a><a href="#s19">19. Governing law and disputes</a><a href="#s20">20. Changes to these Terms</a><a href="#s21">21. General</a><a href="#s22">22. Contact</a></aside></div>
+<footer><span class="sig">Airich Notes</span><span>Handwritten notes, on iPad.</span>
+<a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://github.com/richisblog/airich-notes/issues">Contact</a><span>© 2026</span></footer>
+<button class="top glass" aria-label="Back to top">↑</button>
+<script src="../assets/site.js" defer></script>
+</body></html>
